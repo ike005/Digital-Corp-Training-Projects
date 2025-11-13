@@ -1,0 +1,38 @@
+
+
+#top-header-container{
+    height: 178px;
+    width: 100vw;
+    background-color: #D8D8D8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../assets/background-dots.svg");
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: 50%;
+    border-bottom: 4px solid #BA0C2F;
+
+    .top-header-text{
+        h1{
+            text-align: center;
+            font-size: 36px;
+            font-weight: bolder;
+
+        }
+
+        h2{
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        h3{
+            text-align: center;
+            font-size: 16px;
+            font-weight: lighter;
+            font-style: italic;
+        }
+
+    }
+}

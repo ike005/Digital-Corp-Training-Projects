@@ -1,0 +1,388 @@
+#top-header-container {
+  height: 178px;
+  width: 100vw;
+  background-color: #D8D8D8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../assets/background-dots.svg");
+  background-repeat: no-repeat;
+  background-position: right;
+  background-size: 50%;
+  border-bottom: 4px solid #BA0C2F;
+}
+#top-header-container .top-header-text h1 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: bolder;
+}
+#top-header-container .top-header-text h2 {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+#top-header-container .top-header-text h3 {
+  text-align: center;
+  font-size: 16px;
+  font-weight: lighter;
+  font-style: italic;
+}
+
+.major-divider {
+  width: 100%;
+  height: 1px;
+  margin: 1rem 0;
+}
+
+.minor-divider {
+  width: 50%;
+  height: 1px;
+  margin: 3rem 0;
+}
+
+#main-content-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 25%;
+}
+#main-content-container #header-description-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 3rem 0;
+}
+#main-content-container #header-description-container h2 {
+  text-align: center;
+  font-size: 24.75px;
+  color: #B91F31;
+}
+#main-content-container #header-description-container .description-text {
+  line-height: 18px;
+  text-align: center;
+}
+#main-content-container #header-description-container .description-text h4 {
+  font-size: 11px;
+  font-weight: normal;
+}
+#main-content-container #header-description-container .description-text h4 .normal-span, #main-content-container #header-description-container .description-text h4 .italic-span {
+  color: black;
+  font-weight: bolder;
+}
+#main-content-container #header-description-container .description-text h4 .italic-span {
+  font-style: italic;
+}
+#main-content-container #header-description-container .description-text h4 .restart-link {
+  text-decoration: underline;
+  color: #BA0C2F;
+}
+#main-content-container .indication-required {
+  color: #606060;
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+#main-content-container .indication-required span {
+  color: #BA0C2F;
+}
+#main-content-container .indication-required {
+  padding-bottom: 2.5rem;
+}
+#main-content-container #school-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  width: 100%;
+}
+#main-content-container #school-form-container .school-form-fields {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+#main-content-container #school-form-container .school-form-fields .form-field-container-first-row {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+}
+#main-content-container #school-form-container .school-form-fields .form-field-container-first-row label {
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+#main-content-container #school-form-container .school-form-fields .form-field-container-first-row label span {
+  color: #BA0C2F;
+}
+#main-content-container #school-form-container .school-form-fields .form-field-container-first-row input {
+  width: 100%;
+  height: 38px;
+  border: 1px solid #BCBEC0;
+}
+#main-content-container #school-form-container .school-form-fields .form-field-container-first-row input::placeholder {
+  padding-left: 10px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000000;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row label {
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row label span {
+  color: #BA0C2F;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row input {
+  width: 100%;
+  height: 38px;
+  border: 1px solid #BCBEC0;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row input::placeholder {
+  padding-left: 10px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000000;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row-two-columns {
+  width: 40%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row-two-columns .small-form-field {
+  display: flex;
+  flex-direction: column;
+  width: 45%;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row-two-columns .small-form-field label {
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row-two-columns .small-form-field label span {
+  color: #BA0C2F;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row-two-columns .small-form-field input[type=text] {
+  height: 38px;
+  border: 1px solid #BCBEC0;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row-two-columns .small-form-field input::placeholder {
+  padding-left: 10px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000000;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row-two-columns .small-form-field select {
+  height: 38px;
+  border: 1px solid #BCBEC0;
+  padding-left: 10px;
+  font-size: 15px;
+}
+#main-content-container #school-form-container .school-form-fields .school-form-fields-second-row-two-columns .small-form-field select option {
+  padding-left: 10px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000000;
+}
+#main-content-container #teaching-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  width: 100%;
+}
+#main-content-container #teaching-form-container h4 {
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+#main-content-container #teaching-form-container h4 span {
+  color: #BA0C2F;
+}
+#main-content-container #teaching-form-container .grade-teaching-checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+#main-content-container #teaching-form-container .grade-teaching-checkboxes .grade-teaching-checkboxes-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+#main-content-container #teaching-form-container .grade-teaching-checkboxes .grade-teaching-checkboxes-row label input[type=checkbox] {
+  accent-color: #BA0C2F;
+}
+#main-content-container #teaching-form-container .years-teaching-option-container {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+#main-content-container #teaching-form-container .years-teaching-option-container .years-teaching-option-container-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+#main-content-container #teaching-form-container .years-teaching-option-container .years-teaching-option-container-row span {
+  color: #BA0C2F;
+}
+#main-content-container #teaching-form-container .years-teaching-option-container .years-teaching-option-container-row input {
+  width: 100px;
+  height: 38px;
+  border: 1px solid #BCBEC0;
+  padding-left: 10px;
+}
+#main-content-container #teaching-form-container .years-teaching-option-container .years-teaching-option-container-row input::placeholder {
+  color: #000000;
+  font-size: 15px;
+  font-weight: 400;
+}
+#main-content-container #teaching-form-container .primary-subject-radio-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+#main-content-container #teaching-form-container .primary-subject-radio-buttons label {
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+#main-content-container #teaching-form-container .primary-subject-radio-buttons label span {
+  color: #BA0C2F;
+}
+#main-content-container #teaching-form-container .primary-subject-radio-buttons .primary-subject-radio-buttons-row {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+#main-content-container #teaching-form-container .primary-subject-radio-buttons .primary-subject-radio-buttons-row label {
+  font-weight: 400;
+}
+#main-content-container #teaching-form-container .primary-subject-radio-buttons .primary-subject-radio-buttons-row label input[type=radio] {
+  accent-color: #BA0C2F;
+}
+#main-content-container #login-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  width: 100%;
+}
+#main-content-container #login-form-container .login-form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  width: 40%;
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+#main-content-container #login-form-container .login-form-fields span {
+  color: #BA0C2F;
+}
+#main-content-container #login-form-container .login-form-fields input {
+  width: 100%;
+  height: 38px;
+  border: 1px solid #BCBEC0;
+}
+#main-content-container #login-form-container .login-form-fields input::placeholder {
+  padding-left: 10px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000000;
+}
+#main-content-container #login-form-container .login-form-fields input[type=email] {
+  background-color: #E6E7E8;
+}
+#main-content-container #login-form-container .password-form-fields {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+#main-content-container #login-form-container .password-form-fields .login-form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  width: 40%;
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+#main-content-container #login-form-container .password-form-fields .login-form-fields span {
+  color: #BA0C2F;
+}
+#main-content-container #login-form-container .password-form-fields .login-form-fields input {
+  width: 100%;
+  height: 38px;
+  border: 1px solid #BCBEC0;
+}
+#main-content-container #login-form-container .password-form-fields .login-form-fields input::placeholder {
+  padding-left: 10px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000000;
+}
+#main-content-container #login-form-container p {
+  font-style: italic;
+  font-weight: 400;
+}
+#main-content-container #payment-module-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+#main-content-container #payment-module-container .first-field-paragraph {
+  font-size: 20px;
+  text-align: center;
+}
+#main-content-container #payment-module-container .first-field-paragraph span {
+  font-weight: 700;
+}
+#main-content-container #payment-module-container .payment-header {
+  font-size: 25px;
+}
+#main-content-container #payment-module-container .payment-header span {
+  text-decoration: line-through;
+  text-decoration-color: #BA0C2F;
+  text-decoration-thickness: 2px;
+  color: #606060;
+  font-size: 21px;
+}
+#main-content-container #payment-module-container #payment-button {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  width: 30%;
+  padding: 10px;
+  border: none;
+  background-color: #BA0C2F;
+}
+#main-content-container #payment-module-container .payment-description-paragraph {
+  font-size: 12px;
+  font-weight: 400;
+}
+#main-content-container #payment-processor-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 2rem 0;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+/*# sourceMappingURL=style.css.map */

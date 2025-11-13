@@ -1,0 +1,335 @@
+@import "dividers";
+
+@include major-divider;
+@include minor-divider;
+
+@mixin label-style{
+  font-size: 12px;
+  font-weight: 600;
+  padding-bottom: 5px;
+
+  span{
+    color: #BA0C2F;
+  }
+}
+
+@mixin form-field-input-style{
+  input{
+    width: 100%;
+    height: 38px;
+    border: 1px solid #BCBEC0;
+  }
+
+  input::placeholder{
+    padding-left: 10px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #000000;
+  }
+}
+
+@mixin first-form-field{
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+
+  label{
+    @include label-style;
+  }
+
+  @include form-field-input-style;
+}
+
+#main-content-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 25%;
+
+
+
+  #header-description-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 3rem 0;
+
+
+    h2{
+      text-align: center;
+      font-size: 24.75px;
+      color: #B91F31;
+    }
+
+    .description-text{
+      line-height: 18px;
+
+      text-align: center;
+      h4{
+        font-size: 11px;
+        font-weight: normal;
+
+        .normal-span, .italic-span{
+          color: black;
+          font-weight: bolder;
+        }
+
+        .italic-span{
+          font-style: italic;
+        }
+
+        .restart-link{
+          text-decoration: underline;
+          color: #BA0C2F;
+        }
+      }
+    }
+  }
+
+  .indication-required{
+    color: #606060;
+    @include label-style;
+    padding-bottom: 2.5rem;
+  }
+
+  #school-form-container{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    width: 100%;
+
+    .school-form-fields{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      width: 100%;
+
+      .form-field-container-first-row{
+        @include first-form-field;
+      }
+
+      .school-form-fields-second-row{
+        @include first-form-field;
+      }
+
+      .school-form-fields-second-row-two-columns{
+        width: 40%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+        .small-form-field{
+          display: flex;
+          flex-direction: column;
+          width: 45%;
+          label{
+            @include label-style;
+          }
+
+          input[type="text"]{
+            height: 38px;
+            border: 1px solid #BCBEC0;
+          }
+
+          input::placeholder{
+            padding-left: 10px;
+            font-size: 15px;
+            font-weight: 400;
+            color: #000000;
+          }
+
+          select{
+            height: 38px;
+            border: 1px solid #BCBEC0;
+            padding-left: 10px;
+            font-size: 15px;
+
+            option{
+              padding-left: 10px;
+              font-size: 15px;
+              font-weight: 400;
+              color: #000000;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  #teaching-form-container{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    width: 100%;
+
+    h4{
+      @include label-style;
+    }
+
+    .grade-teaching-checkboxes{
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+
+      .grade-teaching-checkboxes-row{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+
+        label{
+
+          input[type="checkbox"]{
+            accent-color: #BA0C2F;
+          }
+        }
+      }
+    }
+
+    .years-teaching-option-container{
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+
+      .years-teaching-option-container-row{
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+
+        @include label-style;
+
+        input{
+          width: 100px;
+          height: 38px;
+          border: 1px solid #BCBEC0;
+          padding-left: 10px;
+        }
+
+        input::placeholder{
+          color: #000000;
+          font-size: 15px;
+          font-weight: 400;
+        }
+      }
+    }
+
+    .primary-subject-radio-buttons{
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+
+      label{
+        @include label-style;
+      }
+
+      .primary-subject-radio-buttons-row{
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+
+        label{
+          font-weight: 400;
+          input[type="radio"]{
+            accent-color: #BA0C2F;
+          }
+        }
+      }
+    }
+
+  }
+
+  #login-form-container{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    width: 100%;
+
+    .login-form-fields{
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      width: 40%;
+      @include label-style;
+      @include form-field-input-style;
+
+      input[type="email"]{
+        background-color: #E6E7E8;
+      }
+    }
+
+
+    .password-form-fields{
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+
+      .login-form-fields{
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        width: 40%;
+        @include label-style;
+        @include form-field-input-style;
+      }
+    }
+
+
+    p{
+      font-style: italic;
+      font-weight: 400;
+    }
+  }
+
+  #payment-module-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+    width: 100%;
+    margin-bottom: 2rem;
+
+
+    .first-field-paragraph{
+      font-size: 20px;
+      text-align: center;
+      span{
+        font-weight: 700;
+      }
+    }
+
+    .payment-header{
+      font-size: 25px;
+      span{
+        text-decoration: line-through;
+        text-decoration-color: #BA0C2F;
+        text-decoration-thickness: 2px;
+        color: #606060;
+        font-size: 21px;
+      }
+    }
+
+    #payment-button{
+      font-size: 20px;
+      font-weight: 700;
+      color: white;
+      width: 30%;
+      padding: 10px;
+      border: none;
+      background-color: #BA0C2F;
+    }
+
+    .payment-description-paragraph{
+      font-size: 12px;
+      font-weight: 400;
+    }
+  }
+
+  #payment-processor-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    margin: 2rem 0;
+  }
+
+}
